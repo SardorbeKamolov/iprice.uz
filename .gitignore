@@ -1,0 +1,8 @@
+# Manba hujjatlar — ichida shaxsiy ma'lumotlar bor (pasport, JShShIR), repoga kirmaydi
+*.doc
+*.docx
+
+# Lokal sozlamalar
+.claude/settings.local.json
+Thumbs.db
+.DS_Store
